@@ -1,0 +1,19 @@
+# Ignorar la carpeta de compilación de Maven
+/target/
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Archivos de NetBeans
+nbproject/private/
+build/
+dist/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de IDEs
+*.iml
+.idea/
